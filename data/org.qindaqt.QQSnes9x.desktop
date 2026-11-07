@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=QindaSnes9x
+GenericName=SNES Emulator
+Comment=Play Super NES games with the Snes9x core and a QindaTK interface
+Exec=qqsnes9x %f
+Icon=qqsnes9x
+Terminal=false
+Categories=Qt;Game;Emulator;
+MimeType=application/vnd.nintendo.snes.rom;application/x-snes-rom;
+Keywords=snes;super nintendo;emulator;snes9x;rom;game;
+StartupNotify=true
+StartupWMClass=qqsnes9x

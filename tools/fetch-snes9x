@@ -1,0 +1,26 @@
+#!/bin/sh
+# Download and verify the pinned upstream Snes9x release for development
+# builds, then print the CMake flag that points the frontend at it.
+#
+#   tools/fetch-snes9x [DEST]         (default DEST: ./snes9x-1.63)
+#   cmake -B build -DSNES9X_SOURCE_DIR=<printed path>
+#
+# AGENT-CONTRACT: the version and SHA-512 match the snes9x-1.63.tar.gz
+# DIST row of games-emulation/qindasnes9x (and ::gentoo games-emulation/snes9x).
+set -eu
+version=1.63
+sha512=c6f0edc64b673167812ebb5e972afed0d2a51234bb24779cb613cda6cac5580193c738e697199917735bb3bc621cb040796d448db44d0e57bdd781daf24055cf
+root=$(cd "$(dirname "$0")/.." && pwd)
+dest=${1:-"$root/snes9x-$version"}
+tarball=$(mktemp "${TMPDIR:-/tmp}/snes9x-$version.XXXXXX.tar.gz")
+trap 'rm -f "$tarball"' EXIT
+
+if [ -f "$dest/snes9x.h" ]; then
+    echo "-DSNES9X_SOURCE_DIR=$dest"
+    exit 0
+fi
+curl -fsSL -o "$tarball" "https://github.com/snes9xgit/snes9x/archive/$version.tar.gz"
+echo "$sha512  $tarball" | sha512sum -c - >/dev/null
+mkdir -p "$dest"
+tar -xzf "$tarball" -C "$dest" --strip-components=1
+echo "-DSNES9X_SOURCE_DIR=$dest"

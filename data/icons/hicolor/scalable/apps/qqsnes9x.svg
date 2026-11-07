@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- QindaSnes9x: a generic gamepad on the QindaQt dark tile. Original artwork. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2430"/>
+      <stop offset="1" stop-color="#11161e"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9eef4"/>
+      <stop offset="1" stop-color="#b9c3cf"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#tile)"/>
+  <rect x="6.5" y="6.5" width="115" height="115" rx="25.5" fill="none" stroke="#38e1ff" stroke-opacity="0.35"/>
+  <path d="M38 42h52c15.5 0 26 11.6 26 24.5S105.5 91 90 91H74l-6-6h-8l-6 6H38C22.5 91 12 79.4 12 66.5S22.5 42 38 42z" fill="url(#pad)"/>
+  <path d="M33 57h7v-7h8v7h7v8h-7v7h-8v-7h-7z" fill="#2a3442"/>
+  <circle cx="86" cy="58" r="5.5" fill="#38e1ff"/>
+  <circle cx="98" cy="66.5" r="5.5" fill="#38e1ff"/>
+  <circle cx="74" cy="66.5" r="5.5" fill="#2a3442"/>
+  <circle cx="86" cy="75" r="5.5" fill="#2a3442"/>
+  <rect x="56" y="62" width="8" height="4" rx="2" fill="#6b7787"/>
+  <rect x="56" y="70" width="8" height="4" rx="2" fill="#6b7787"/>
+</svg>

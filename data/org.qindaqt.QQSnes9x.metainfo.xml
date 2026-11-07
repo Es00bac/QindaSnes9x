@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.qindaqt.QQSnes9x</id>
+  <name>QindaSnes9x</name>
+  <summary>Super NES emulator with a QindaTK interface</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later AND LicenseRef-Snes9x</project_license>
+  <description>
+    <p>
+      QindaSnes9x runs Super NES games with the Snes9x emulation core inside a
+      native QindaTK window for the QindaQt desktop: global menu, QindaTK
+      settings, gamepad hot-plug with automatic SNES layout, save-state slots,
+      rewind, fast-forward and cheats.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.qindaqt.QQSnes9x.desktop</launchable>
+  <provides>
+    <binary>qqsnes9x</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+</component>
